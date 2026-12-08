@@ -3,7 +3,7 @@
 Estudante de Sistemas de Informação (UNIPAM), em Patos de Minas, MG.
 Gosto de front-end, design de interfaces e de aprender tecnologias novas.
 
-**Portfólio:** https://SEU-LINK-AQUI
+**Portfólio:** https://lucasfernandes-dev.netlify.app/
 **LinkedIn:** https://www.linkedin.com/in/lucasfernbs
 
 ### No que estou focado
